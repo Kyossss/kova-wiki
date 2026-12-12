@@ -1,7 +1,7 @@
 # KovaLib
 
 KovaLib draws menus on the player's screen that keep working when they use **shaderpacks** (Iris,
-OptiFine). It's a free library: on its own it shows nothing to players. Plugins built on it, such as
+OptiFine). It's a free library: on its own it shows nothing to players. Kova's plugins, such as
 KovaProfile, draw their menus with it.
 
 ## Why it exists
@@ -32,7 +32,7 @@ alone.
 - **Re-skinnable.** Every menu picture, from KovaLib and from plugins built on it, can be replaced with
   your own PNG, and you can add your own fonts. See [Customizing](customization.md).
 - **Typing without chat.** Plugins can ask players to type, such as a name or a search, in KovaLib's
-  own text box, which updates as they type. See [Text input](developers/text-input.md).
+  own text box, which updates as they type.
 - **No commands, no permissions.** Everything is in `config.yml`.
 
 ## Requirements
@@ -55,7 +55,7 @@ alone.
 ## Limits worth knowing
 
 - Menu text is **plain English letters, digits and punctuation** (printable ASCII). Other characters show as `?`.
-- Text comes in **4 sizes**, in any colour (see [the developer docs](developers/screens.md#text)).
+- Text comes in **4 sizes**, in any colour.
 - Menu pictures are loaded at startup. Changing one needs a **restart**. Plain boxes are the exception: their size and colour can change at any time.
 - Boxes line up on a **4-pixel grid** on the 1920×1080 menu canvas.
 - On **1.21.5** clients the cursor moves in steps instead of gliding, and typing happens in a plain anvil instead of KovaLib's text box: that version gives the menu shaders no clock to work with. Everything else works the same.
@@ -68,4 +68,3 @@ alone.
 - [Configuration](configuration.md)
 - [Customizing pictures and fonts](customization.md)
 - [Troubleshooting](troubleshooting.md)
-- [For developers](developers/getting-started.md)
