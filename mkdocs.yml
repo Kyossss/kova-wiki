@@ -33,6 +33,12 @@ theme:
     - content.code.copy
     - toc.follow
 
+extra_css:
+  - stylesheets/kova.css
+
+extra_javascript:
+  - javascripts/tutorial.js
+
 markdown_extensions:
   - admonition
   - attr_list
@@ -53,3 +59,35 @@ nav:
       - Configuration: kovalib/configuration.md
       - Pictures and fonts: kovalib/customization.md
       - Troubleshooting: kovalib/troubleshooting.md
+  - KovaMenus:
+      - kovamenus/index.md
+      - Before you buy: kovamenus/before-you-buy.md
+      - Quick start: kovamenus/quick-start.md
+      - Tutorials:
+          - Your first menu: kovamenus/tutorials/first-menu.md
+          - Buttons that do things: kovamenus/tutorials/buttons.md
+          - A shop: kovamenus/tutorials/shop.md
+          - A warps menu: kovamenus/tutorials/warps.md
+          - A HUD: kovamenus/tutorials/hud.md
+          - The map and waypoints: kovamenus/tutorials/map.md
+          - Your own look: kovamenus/tutorials/look.md
+          - Your first script: kovamenus/tutorials/first-script.md
+          - "Nodes: make things happen": kovamenus/tutorials/nodes.md
+          - Design, Logic and Scripts together: kovamenus/tutorials/together.md
+      - Tips and tricks: kovamenus/tips.md
+      - Running it on your server: kovamenus/running.md
+      - Help: kovamenus/help.md
+      - FAQ: kovamenus/faq.md
+      - Changelog: kovamenus/changelog.md
+      - Reference:
+          - Menu files: kovamenus/menu-files.md
+          - The web editor: kovamenus/web-editor.md
+          - Scripts: kovamenus/scripts.md
+          - Commands, permissions and config: kovamenus/commands.md
+      - For developers:
+          - Getting started: kovamenus/developers/getting-started.md
+          - Drawing screens: kovamenus/developers/screens.md
+          - Display options: kovamenus/developers/options.md
+          - When menus can show: kovamenus/developers/readiness.md
+          - Text input: kovamenus/developers/text-input.md
+          - API reference: kovamenus/developers/reference.md

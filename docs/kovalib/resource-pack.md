@@ -73,6 +73,20 @@ into it, so players download one pack:
 If your pack already has its own `assets/minecraft/shaders/core/rendertype_text.vsh` or `text.vsh`,
 those clash with KovaLib's. A pack can only use one of each per Minecraft version.
 
+## Pictures added while the server runs
+
+Plugins built on KovaLib can add pictures without a restart, such as KovaMenus when you add one in its
+editor. The plugin then asks whether to send the updated pack now or later:
+
+- **KovaLib's own pack:** sent to everyone online straight away (each player sees the resource reload
+  screen for a few seconds), or given to players when they next join.
+- **Nexo:** KovaLib runs `/nexo reload pack`, and Nexo sends the pack as its own settings say
+  (`Pack.dispatch.send_on_reload`). Choosing later leaves it for Nexo's next pack reload or restart.
+- **Hosted elsewhere or merged:** the zip in `plugins/KovaLib/pack/` is updated; upload or merge it again.
+
+Until a player has the new pack, the new pictures simply don't show for them. Everything else in the menu
+works as normal.
+
 ## Players who decline the pack
 
 With `required: false` (the default), a player who declines can keep playing, but menus won't show for

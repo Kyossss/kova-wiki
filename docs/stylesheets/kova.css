@@ -1,0 +1,32 @@
+/* Tutorial animations: full width, rounded, at the top of each tutorial. */
+video.tutorial {
+  width: 100%;
+  border-radius: 8px;
+  margin: 0.5em 0 1.2em;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* Buttons under each tutorial video: back, pause, next, and a chip per step. */
+.tutorial-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin: -0.6em 0 1.4em;
+}
+.tutorial-bar button {
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: 8px;
+  border: 1px solid #7c5cbf;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.tutorial-bar button:hover { background: #7c5cbf33; }
+.tutorial-bar button:focus-visible { outline: 3px solid #b794f6; outline-offset: 2px; }
+.tutorial-steps { display: flex; flex-wrap: wrap; gap: 6px; width: 100%; }
+.tutorial-steps button { min-height: 34px; padding: 0 10px; font-size: 0.8em; border-color: #7c5cbf66; }
+.tutorial-steps button.on { background: #7c5cbf; border-color: #b794f6; color: #fff; }

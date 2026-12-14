@@ -24,6 +24,7 @@ Rules for a replacement:
 - **The height on screen stays the same.** Each picture has a fixed height on the 1920×1080 canvas; your
   image is scaled to it. The width follows your image's shape, so keep the same proportions to keep the
   same layout.
+- **The cursor's height** is the one set by [`cursor.size`](configuration.md#cursor).
 - **Big pictures:** an image wider or taller than 256 pixels is cut into tiles. Its height on screen must
   then be an exact multiple of the image's height. If a replacement is rejected for this, make the
   image's height divide the original's on-screen height.
@@ -35,14 +36,15 @@ KovaLib never overwrites a file you've put there, even when it updates.
 
 ## Fonts
 
-Menu text uses KovaLib's built-in lettering, called `default`. To add your own:
+KovaLib comes with two letterings: `default`, and `kova_pixel`, a blocky pixel font that stays sharp at any
+size. Use either name wherever a plugin offers a font setting. To add your own:
 
 1. Put a `.ttf` or `.otf` file in `plugins/KovaLib/fonts/`, for example `fonts/Pixel Art.ttf`.
 2. Restart. The log says `Font 'pixel_art' loaded`.
 3. Use that name (the file name in lowercase, with spaces and symbols turned into `_`) wherever a plugin
    offers a font setting.
 
-Up to **13 fonts** besides `default`. Only plain English letters, digits and punctuation are drawn;
+Up to **12 fonts** besides those two. Only plain English letters, digits and punctuation are drawn;
 a character your font lacks shows blank.
 
 ### Tuning a font

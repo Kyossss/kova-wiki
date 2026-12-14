@@ -5,8 +5,8 @@
 2. **Install packetevents** (required, free). Download it from
    [Modrinth](https://modrinth.com/plugin/packetevents) and put the jar in `plugins/`. KovaLib won't
    start without it.
-3. **Put `KovaLib-<version>.jar` in `plugins/`**, along with the plugin that uses it (for example
-   KovaProfile).
+3. **Put `KovaLib-<version>.jar` in `plugins/`**, along with the plugin that uses it. With
+   KovaMenus you can skip this: KovaMenus brings KovaLib and installs it on its first start.
 4. **Start the server.** KovaLib creates `plugins/KovaLib/` with:
 
    | File or folder | What it is |

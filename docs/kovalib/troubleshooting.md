@@ -47,6 +47,7 @@ Something replaced KovaLib's GUI shaders for that player's version: see the prev
 ## The cursor is too fast, too slow, or jittery
 
 - Speed: `cursor.sensitivity` (default `14.0`).
+- Too big: `cursor.size` (`small`, `medium` or `large`).
 - Jitter or stutter: raise `cursor.smoothing-delay` (default `1.0`) a little, to `1.25` or `1.5`. Players
   with a laggy connection need more.
 - Still wrong: set `cursor.instant: false` and `cursor.smoothing-delay: 1.5`, the older way of moving
