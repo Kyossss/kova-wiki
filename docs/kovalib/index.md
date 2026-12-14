@@ -41,7 +41,7 @@ alone.
 
 | | |
 |---|---|
-| Server software | **Paper**, or a Paper fork such as Purpur. Spigot and Folia are not supported. |
+| Server software | **Paper**. Paper forks such as Purpur should work *(untested)*. Spigot and Folia are not supported. |
 | Minecraft | **1.21.4 to 26.3**, players on any of those versions (with ViaVersion, too). A newer Minecraft version needs a KovaLib update before menus show on it. |
 | Java | 21 or newer (the version your Minecraft server already needs) |
 | Required | [packetevents](https://modrinth.com/plugin/packetevents) (free) |

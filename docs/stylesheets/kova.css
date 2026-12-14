@@ -67,3 +67,6 @@ video.tutorial {
 .tutorial-steps { display: flex; flex-wrap: wrap; gap: 6px; width: 100%; }
 .tutorial-steps button { min-height: 34px; padding: 0 10px; font-size: 0.8em; border-color: #7c5cbf66; }
 .tutorial-steps button.on { background: #7c5cbf; border-color: #b794f6; color: #fff; }
+
+/* Tables written with an empty header row (| | |) show no header. */
+.md-typeset table thead:not(:has(th:not(:empty))) { display: none; }

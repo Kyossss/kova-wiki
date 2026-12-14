@@ -6,7 +6,7 @@ What KovaMenus needs, what it works with, and its limits, on one page.
 
 | | |
 |---|---|
-| **Server** | **Paper** or **Purpur**, Minecraft **1.21.4** and newer (tested on 1.21.4 and 26.1.2) |
+| **Server** | **Paper**, Minecraft **1.21.4** and newer (tested on 1.21.4 and 26.1.2). Purpur and other Paper forks should work *(untested)* |
 | **Spigot or Bukkit** | No: KovaLib needs Paper |
 | **Folia** | No, not for now |
 | **Java** | Whatever your Paper version needs (Java 21 or newer) |

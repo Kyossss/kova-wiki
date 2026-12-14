@@ -1,6 +1,6 @@
 # Installing KovaLib
 
-1. **Check the requirements.** You need a Paper (or Purpur) server on Minecraft 1.21.4 to 26.3.
+1. **Check the requirements.** You need a Paper server (Purpur and other Paper forks: untested) on Minecraft 1.21.4 to 26.3.
    See [Requirements](index.md#requirements).
 2. **Install packetevents** (required, free). Download it from
    [Modrinth](https://modrinth.com/plugin/packetevents) and put the jar in `plugins/`. KovaLib won't
