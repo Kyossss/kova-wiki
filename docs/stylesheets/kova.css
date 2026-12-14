@@ -1,3 +1,40 @@
+/* Kova look (same as the wiki preview): brand colours and fonts over Material's dark scheme. */
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&display=swap");
+[data-md-color-scheme="slate"] {
+  --md-hue: 265;
+  --md-default-bg-color: #0d0a14;
+  --md-default-fg-color: #ece8f6;
+  --md-default-fg-color--light: #a79fc0;
+  --md-default-fg-color--lighter: #a79fc099;
+  --md-default-fg-color--lightest: #2c2439;
+  --md-primary-fg-color: #16111f;
+  --md-primary-fg-color--light: #2c2439;
+  --md-primary-fg-color--dark: #0d0a14;
+  --md-primary-bg-color: #ece8f6;
+  --md-primary-bg-color--light: #a79fc0;
+  --md-accent-fg-color: #e0a3d5;
+  --md-accent-fg-color--transparent: #b794f61a;
+  --md-typeset-color: #ece8f6;
+  --md-typeset-a-color: #b794f6;
+  --md-code-bg-color: #16111f;
+  --md-code-fg-color: #ece8f6;
+  --md-footer-bg-color: #16111f;
+  --md-footer-bg-color--dark: #0d0a14;
+  --md-typeset-table-color: #2c2439;
+  --md-admonition-bg-color: #16111f;
+}
+.md-header { border-bottom: 1px solid #2c2439; box-shadow: none; }
+.md-tabs { background: #16111f; }
+.md-header__title, .md-typeset h1, .md-typeset h2, .md-typeset h3, .md-nav__title {
+  font-family: "Bricolage Grotesque", Figtree, sans-serif;
+}
+.md-typeset h1 { font-weight: 800; color: #ece8f6; letter-spacing: -0.02em; }
+.md-typeset h2, .md-typeset h3 { font-weight: 700; }
+.md-nav__link--active, .md-nav__link:is(:focus, :hover) { color: #b794f6; }
+.md-typeset table:not([class]) th { background: #16111f; }
+.md-typeset code { border-radius: 4px; }
+.md-search__form { background: #0d0a14aa; }
+
 /* Tutorial animations: full width, rounded, at the top of each tutorial. */
 video.tutorial {
   width: 100%;
